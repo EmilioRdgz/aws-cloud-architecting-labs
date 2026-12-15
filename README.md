@@ -41,7 +41,7 @@ flowchart LR
 ---
 ### Diagrama de Red implementado en los Laboratorios 
 
-![Red VPC ](/diagramas/vpc-cafeteria.png)
+![Red VPC ](diagramas/vpc-cafeteria.png)
 **Diagrama elaborado en draw.io, basado en el del laboratorio de AWS Academy.**
 
 ### Componentes
@@ -76,7 +76,7 @@ El objetivo de este laboratorio fue crear una VPC donde pudiera trabajar con una
 ---
 ### Diagrama de Arquitectura Serverless implementado en los Laboratorios
 
-![Arquitectura Serverless ](/diagramas/serverless-cafeteria.png)
+![Arquitectura Serverless ](diagramas/serverless-cafeteria.png)
 **Diagrama elaborado en draw.io, basado en el del laboratorio de AWS Academy.**
 
 ### Componentes
